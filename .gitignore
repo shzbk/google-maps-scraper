@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# App state
+gmaps_data.db
+gmaps_data.db-journal
+gmaps_data.db-wal
+gmaps_data.db-shm
+gmaps_prefs.json
+.gmaps_bootstrap_complete
+scraper.log
+
+# Local CSV exports
+*.csv
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Original reference script (excluded from repo)
+gmaps_scraper (1).py
